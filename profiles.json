@@ -1,0 +1,7 @@
+{
+  "profiles": {
+    "1": "Usuario1",
+    "2": "Usuario2"
+  },
+  "active": "1"
+}

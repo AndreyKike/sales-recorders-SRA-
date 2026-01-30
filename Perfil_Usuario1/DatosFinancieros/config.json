@@ -1,0 +1,20 @@
+{
+  "salt": "7ec5b07ede7208faec8ffae25e22e488e21c3bdbaefed9909739aa0d3cf941af",
+  "hashed_password": "491c967e99307f709c6f12d0122d13ab79f67940d62cf62fcb0e1a9971b5dd5e",
+  "backup_interval_days": 7,
+  "dark_mode": false,
+  "budgets": {},
+  "savings_goal": {
+    "target": 0.0,
+    "name": "Meta",
+    "created": "2025-10-17T22:32:02.579926"
+  },
+  "reminders": [],
+  "prefs": {
+    "geometry": "01d9d0cb0003000000000000fffffff80000077f0000043700000060000000550000071f000004200000000002000000078000000000000000170000077f00000437",
+    "filter_tipo": "",
+    "filter_categoria": "",
+    "filter_desde": "2025-10-01",
+    "filter_hasta": "2025-10-30"
+  }
+}
